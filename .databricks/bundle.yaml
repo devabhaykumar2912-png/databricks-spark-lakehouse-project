@@ -1,0 +1,21 @@
+resources:
+  - name: example-resource
+    type: compute
+    properties:
+      instance_type: Standard_D3_v2
+      region: eastus
+
+environments:
+  development:
+    variables:
+      ENV_NAME: development
+  production:
+    variables:
+      ENV_NAME: production
+
+includes:
+  - ../other-config/config1.yaml
+  - ../other-config/config2.yaml
+
+variables:
+  MY_VAR: my_value
